@@ -4,7 +4,7 @@ class Solution(object):
         :type nums: List[int]
         :rtype: List[int]
         """
-        seen=range(min(nums),max(nums))
+        seen=range(min(nums)+1,max(nums))
         for i in nums:
             if i in seen:
                 seen.remove(i)
