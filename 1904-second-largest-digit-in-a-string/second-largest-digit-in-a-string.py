@@ -5,9 +5,8 @@ class Solution:
         for i in s:
             if i.isdigit():
                 if int(i)>max1:
+                    max2=max1
                     max1=int(i)
-        for i in s:
-            if i.isdigit():
                 if int(i)>max2 and int(i)!=max1:
                     max2=int(i)         
         return  -1 if max2<0 else max2
